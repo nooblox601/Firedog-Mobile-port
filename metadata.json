@@ -1,0 +1,6 @@
+{
+  "name": "Firedog",
+  "description": "A fast, privacy-focused Android web browser with multi-tab browsing, private mode, enhanced tracking protection, bookmarks, and history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
